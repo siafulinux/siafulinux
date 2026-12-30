@@ -17,7 +17,7 @@ end to end.
 
 🌐 **[siafulinux.ct.ws](https://siafulinux.ct.ws)** — portfolio with a working terminal (try `hack`), and the consultation form
 
-## $ featured-work
+## 🐜 featured-work
 
 ### Alexander Armory — [alexanderarmory.com](https://alexanderarmory.com)
 
@@ -29,7 +29,7 @@ gallery, support/FAQ, customer reviews, product registration, and contact —
 with a custom admin and full-page block editor so the shop can update
 everything itself. Client code stays private; this is a public case study only.
 
-## $ what-i-do
+## 🐜 what-i-do
 
 - **Business websites** — design, build, deployment, and ongoing maintenance,
   with editors clients can actually use
@@ -43,13 +43,13 @@ everything itself. Client code stays private; this is a public case study only.
   Suite, and Hashcat; TryHackMe Jr. Penetration Tester learning-path
   certificate
 
-## $ also-here
+## 🐜 also-here
 
 A Pi-hole / Unbound / Squid install script (Docker/Podman), an installer for
 penetration-testing tools on Debian, Bash automation, and an early
 open-source video converter featured by FOSSWire in 2008.
 
-## $ currently
+## 🐜 currently
 
 Completing WGU Academy's Introduction to IT course, required for admission
 to WGU's B.S. in Cybersecurity and Information Assurance.

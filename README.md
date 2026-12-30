@@ -1,14 +1,23 @@
-# Siafu Linux
+[![Siafu Linux](banner.svg)](https://siafulinux.ct.ws)
 
-**Websites built properly. Systems supported honestly.**
+[![Website](https://img.shields.io/badge/website-siafulinux.ct.ws-1db954?style=for-the-badge&labelColor=04140a)](https://siafulinux.ct.ws)
+[![Portfolio](https://img.shields.io/badge/portfolio-interactive_terminal-1db954?style=for-the-badge&labelColor=04140a)](https://siafulinux.github.io)
+[![Live work](https://img.shields.io/badge/live-alexanderarmory.com-1db954?style=for-the-badge&labelColor=04140a)](https://alexanderarmory.com)
+
+```console
+siafu@linux:~$ whoami
+IT support, Linux systems & web development · Georgia, United States
+siafu@linux:~$ hack
+TRACEBREAKER — crack the password before the trace completes (on the portfolio)
+```
 
 IT support and web development from Georgia, United States — live business
 websites, Linux systems, and self-hosted services, built and maintained
 end to end.
 
-🌐 **[siafulinux.ct.ws](https://siafulinux.ct.ws)** — portfolio and consultation form
+🌐 **[siafulinux.ct.ws](https://siafulinux.ct.ws)** — portfolio with a working terminal (try `hack`), and the consultation form
 
-## Featured work
+## $ featured-work
 
 ### Alexander Armory — [alexanderarmory.com](https://alexanderarmory.com)
 
@@ -20,7 +29,7 @@ gallery, support/FAQ, customer reviews, product registration, and contact —
 with a custom admin and full-page block editor so the shop can update
 everything itself. Client code stays private; this is a public case study only.
 
-## What I do
+## $ what-i-do
 
 - **Business websites** — design, build, deployment, and ongoing maintenance,
   with editors clients can actually use
@@ -34,13 +43,13 @@ everything itself. Client code stays private; this is a public case study only.
   Suite, and Hashcat; TryHackMe Jr. Penetration Tester learning-path
   certificate
 
-## Also here
+## $ also-here
 
 A Pi-hole / Unbound / Squid install script (Docker/Podman), an installer for
 penetration-testing tools on Debian, Bash automation, and an early
 open-source video converter featured by FOSSWire in 2008.
 
-## Currently
+## $ currently
 
 Completing WGU Academy's Introduction to IT course, required for admission
 to WGU's B.S. in Cybersecurity and Information Assurance.
